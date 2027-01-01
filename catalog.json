@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "test-song-1",
+      "title": "Midnight Terrace",
+      "artist": "Yibe Test",
+      "style": "Lo-fi",
+      "duration": 66,
+      "audio": "test-song-1.mp3",
+      "cover": "test-song-1.jpg"
+    },
+    {
+      "id": "test-song-2",
+      "title": "Morning Diya",
+      "artist": "Yibe Test",
+      "style": "Bhakti",
+      "duration": 58,
+      "audio": "test-song-2.mp3",
+      "cover": "test-song-2.jpg"
+    },
+    {
+      "id": "test-song-3",
+      "title": "Highway Breeze",
+      "artist": "Yibe Test",
+      "style": "Haryanvi",
+      "duration": 62,
+      "audio": "test-song-3.mp3",
+      "cover": "test-song-3.jpg"
+    }
+  ]
+}
